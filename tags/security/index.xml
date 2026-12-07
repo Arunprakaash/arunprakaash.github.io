@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Mon, 12 Jun 2023 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://arunprakaash.github.io/tags/security/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Live Pages: Letting an AI Agent Write Code That Runs on Real Data</title>
+				<link>https://arunprakaash.github.io/curiosities/2026-12-07/live-pages/</link>
+				<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://arunprakaash.github.io/curiosities/2026-12-07/live-pages/</guid>
+				<description>How we let an agent build pages that refresh themselves from private data, without trusting a single line of the code it writes.</description>
+			</item>
 			<item>
 				<title>Defensive Distillation</title>
 				<link>https://arunprakaash.github.io/curiosities/2023-06-12/defensive-distillation/</link>

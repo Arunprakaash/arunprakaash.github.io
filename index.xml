@@ -10,7 +10,7 @@
 		
 		
 		
-			<lastBuildDate>Tue, 20 Oct 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://arunprakaash.github.io/index.xml" rel="self" type="application/rss+xml" />
 			<item>
@@ -33,6 +33,13 @@
 				<pubDate>Wed, 21 Feb 2024 00:00:00 +0000</pubDate>
 				<guid></guid>
 				<description>A FastAPI WebSocket server that streams speech from the OpenVoice text-to-speech model.</description>
+			</item>
+			<item>
+				<title>Live Pages: Letting an AI Agent Write Code That Runs on Real Data</title>
+				<link>https://arunprakaash.github.io/curiosities/2026-12-07/live-pages/</link>
+				<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://arunprakaash.github.io/curiosities/2026-12-07/live-pages/</guid>
+				<description>How we let an agent build pages that refresh themselves from private data, without trusting a single line of the code it writes.</description>
 			</item>
 			<item>
 				<title>13 — Build a Mini-GPT</title>

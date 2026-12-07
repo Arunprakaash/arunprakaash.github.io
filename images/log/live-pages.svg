@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#e8f1f8"/>
+  <rect x="860" y="80" width="250" height="190" rx="14" fill="none" stroke="#a9c6de" stroke-width="6"/>
+  <rect x="900" y="120" width="170" height="110" rx="8" fill="#c9dced"/>
+  <circle cx="985" cy="175" r="22" fill="#e8f1f8"/>
+  <text x="70" y="300" font-family="Arial, sans-serif" font-size="68" fill="#1f3a52">Live Pages</text>
+  <text x="70" y="370" font-family="Arial, sans-serif" font-size="34" fill="#3f6382">AI-written code on real data, trusted with nothing</text>
+</svg>
