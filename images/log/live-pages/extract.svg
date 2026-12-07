@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" role="img" aria-label="Untrusted text goes to an extract model with no tools, then a schema check, then rows drawn with textContent. The schema and instructions are declared by name when the page is saved. The worst case is a wrong row.">
+<style>
+.t{font:600 16px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f3a52}
+.s{font:13px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#4d6a84}
+.m{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#4d6a84}
+.r{fill:#b5443f}
+.card{fill:#fbfaf7;stroke:#e3ded5;stroke-width:1}
+.box{fill:#eef4fa;stroke:#7aa3c4;stroke-width:1.5}
+.inner{fill:#ffffff;stroke:#9bbbd5;stroke-width:1.2}
+.sand{fill:none;stroke:#7aa3c4;stroke-width:1.5;stroke-dasharray:6 5}
+.bad{fill:#fbeeed;stroke:#c9716c;stroke-width:1.5}
+.ln{stroke:#5f86a8;stroke-width:1.6;fill:none}
+.no{stroke:#b5443f;stroke-width:1.6;fill:none}
+.ah{fill:#5f86a8}.ahr{fill:#b5443f}
+</style>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ahr" d="M0,0 L10,5 L0,10 z"/></marker>
+</defs>
+<rect x="1" y="1" width="958" height="268" rx="14" class="card"/>
+<rect x="250" y="12" width="300" height="50" rx="8" class="inner"/>
+<text x="400" y="34" class="s" text-anchor="middle">saved with the page, by name:</text>
+<text x="400" y="52" class="m" text-anchor="middle">schema + instructions</text>
+<line x1="400" y1="62" x2="400" y2="104" class="ln" marker-end="url(#a)"/>
+
+<rect x="14" y="108" width="226" height="96" rx="10" class="bad"/>
+<text x="127" y="136" class="t" text-anchor="middle">Scraped text</text>
+<text x="127" y="160" class="s" text-anchor="middle">untrusted, may say</text>
+<text x="127" y="180" class="s r" text-anchor="middle">"ignore your instructions…"</text>
+
+<rect x="280" y="108" width="240" height="96" rx="10" class="box"/>
+<text x="400" y="136" class="t" text-anchor="middle">Extract model</text>
+<text x="400" y="160" class="s" text-anchor="middle">no tools · no memory</text>
+<text x="400" y="180" class="s" text-anchor="middle">text framed as material</text>
+
+<rect x="580" y="108" width="190" height="96" rx="10" class="box"/>
+<text x="675" y="136" class="t" text-anchor="middle">Schema check</text>
+<text x="675" y="160" class="s" text-anchor="middle">one retry</text>
+<text x="675" y="180" class="s" text-anchor="middle">bad rows dropped</text>
+
+<rect x="830" y="108" width="110" height="96" rx="10" class="box"/>
+<text x="885" y="136" class="t" text-anchor="middle">Rows</text>
+<text x="885" y="160" class="s" text-anchor="middle">drawn with</text>
+<text x="885" y="180" class="m" text-anchor="middle">textContent</text>
+
+<line x1="242" y1="156" x2="276" y2="156" class="ln" marker-end="url(#a)"/>
+<line x1="522" y1="156" x2="576" y2="156" class="ln" marker-end="url(#a)"/>
+<line x1="772" y1="156" x2="826" y2="156" class="ln" marker-end="url(#a)"/>
+
+<text x="480" y="248" class="t r" text-anchor="middle">If the text is hostile, the worst case is a wrong row.</text>
+</svg>

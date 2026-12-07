@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 330" role="img" aria-label="The loader runs in a Deno process with no permissions and talks to a gateway over stdin and stdout; the gateway checks each of four request types and sends it on.">
+<style>
+.t{font:600 16px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f3a52}
+.s{font:13px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#4d6a84}
+.m{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#4d6a84}
+.r{fill:#b5443f}
+.card{fill:#fbfaf7;stroke:#e3ded5;stroke-width:1}
+.box{fill:#eef4fa;stroke:#7aa3c4;stroke-width:1.5}
+.inner{fill:#ffffff;stroke:#9bbbd5;stroke-width:1.2}
+.sand{fill:none;stroke:#7aa3c4;stroke-width:1.5;stroke-dasharray:6 5}
+.bad{fill:#fbeeed;stroke:#c9716c;stroke-width:1.5}
+.ln{stroke:#5f86a8;stroke-width:1.6;fill:none}
+.no{stroke:#b5443f;stroke-width:1.6;fill:none}
+.ah{fill:#5f86a8}.ahr{fill:#b5443f}
+</style>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ahr" d="M0,0 L10,5 L0,10 z"/></marker>
+</defs>
+<rect x="1" y="1" width="988" height="328" rx="14" class="card"/>
+<rect x="20" y="30" width="300" height="270" rx="12" class="sand"/>
+<text x="170" y="58" class="t" text-anchor="middle">Deno process, one per refresh</text>
+<text x="170" y="79" class="s r" text-anchor="middle">no network · no files · no env · no imports</text>
+<rect x="45" y="98" width="250" height="68" rx="8" class="inner"/>
+<text x="170" y="126" class="t" text-anchor="middle">loader</text>
+<text x="170" y="148" class="s" text-anchor="middle">agent-written, trusted with nothing</text>
+<rect x="45" y="184" width="250" height="68" rx="8" class="inner"/>
+<text x="170" y="212" class="t" text-anchor="middle">api (frozen)</text>
+<text x="170" y="234" class="m" text-anchor="middle">tools.call · extract · previous</text>
+<text x="170" y="282" class="s" text-anchor="middle">120 s · 100 requests · 128 MB heap</text>
+
+<line x1="324" y1="150" x2="456" y2="150" class="ln" marker-end="url(#a)"/>
+<text x="390" y="168" class="s" text-anchor="middle">requests</text>
+<line x1="456" y1="192" x2="324" y2="192" class="ln" marker-end="url(#a)"/>
+<text x="390" y="210" class="s" text-anchor="middle">answers</text>
+<text x="390" y="240" class="m" text-anchor="middle">stdin / stdout</text>
+<text x="390" y="258" class="m" text-anchor="middle">JSON lines</text>
+
+<rect x="460" y="30" width="200" height="270" rx="12" class="box"/>
+<text x="560" y="58" class="t" text-anchor="middle">Gateway</text>
+<text x="560" y="79" class="s" text-anchor="middle">checks every request</text>
+<text x="482" y="128" class="m">tools.call</text>
+<text x="482" y="173" class="m">extract</text>
+<text x="482" y="218" class="m">previous</text>
+<text x="482" y="263" class="m">log · progress</text>
+
+<line x1="630" y1="124" x2="716" y2="124" class="ln" marker-end="url(#a)"/>
+<line x1="630" y1="169" x2="716" y2="169" class="ln" marker-end="url(#a)"/>
+<line x1="630" y1="214" x2="716" y2="214" class="ln" marker-end="url(#a)"/>
+<line x1="630" y1="259" x2="716" y2="259" class="ln" marker-end="url(#a)"/>
+<rect x="720" y="104" width="250" height="40" rx="8" class="box"/>
+<text x="845" y="129" class="s" text-anchor="middle">declared tools, as the presser</text>
+<rect x="720" y="149" width="250" height="40" rx="8" class="box"/>
+<text x="845" y="174" class="s" text-anchor="middle">extract model (no tools)</text>
+<rect x="720" y="194" width="250" height="40" rx="8" class="box"/>
+<text x="845" y="219" class="s" text-anchor="middle">this person's last snapshot</text>
+<rect x="720" y="239" width="250" height="40" rx="8" class="box"/>
+<text x="845" y="264" class="s" text-anchor="middle">run log · status line on the page</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 425" role="img" aria-label="Private data and untrusted content overlap; the third circle, a way out, is removed by design.">
+<style>
+.t{font:600 16px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f3a52}
+.s{font:13px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#4d6a84}
+.m{font:12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#4d6a84}
+.r{fill:#b5443f}
+.card{fill:#fbfaf7;stroke:#e3ded5;stroke-width:1}
+.box{fill:#eef4fa;stroke:#7aa3c4;stroke-width:1.5}
+.inner{fill:#ffffff;stroke:#9bbbd5;stroke-width:1.2}
+.sand{fill:none;stroke:#7aa3c4;stroke-width:1.5;stroke-dasharray:6 5}
+.bad{fill:#fbeeed;stroke:#c9716c;stroke-width:1.5}
+.ln{stroke:#5f86a8;stroke-width:1.6;fill:none}
+.no{stroke:#b5443f;stroke-width:1.6;fill:none}
+.ah{fill:#5f86a8}.ahr{fill:#b5443f}
+</style>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0,0 L10,5 L0,10 z"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ahr" d="M0,0 L10,5 L0,10 z"/></marker>
+</defs>
+<rect x="1" y="1" width="758" height="423" rx="14" class="card"/>
+<circle cx="290" cy="150" r="128" fill="#d6e6f5" fill-opacity="0.75" stroke="#6f9cc4" stroke-width="1.6"/>
+<circle cx="470" cy="150" r="128" fill="#d7eee3" fill-opacity="0.75" stroke="#5fa383" stroke-width="1.6"/>
+<circle cx="380" cy="282" r="128" fill="#fbe1de" fill-opacity="0.7" stroke="#c9716c" stroke-width="1.6" stroke-dasharray="7 5"/>
+<g text-anchor="middle">
+<text x="245" y="112" class="t" style="font-size:15px">Private data</text>
+<text x="245" y="131" class="s">about real people</text>
+<text x="515" y="112" class="t" style="font-size:15px">Untrusted content</text>
+<text x="515" y="131" class="s">web pages, documents</text>
+<text x="380" y="190" class="t r" style="font-size:15px">all three</text>
+<text x="380" y="208" class="s r">= data leaks</text>
+<text x="380" y="330" class="t" style="font-size:15px">A way out</text>
+<text x="380" y="349" class="s">network, image URLs, links</text>
+<text x="380" y="373" class="s r">removed by design</text>
+</g>
+</svg>

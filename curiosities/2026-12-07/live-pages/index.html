@@ -256,6 +256,27 @@
 <li><strong>Untrusted content.</strong> A page might read a web page, a document, or text someone else typed. Any of it can contain instructions aimed at a model.</li>
 <li><strong>A way out.</strong> The ability to send data somewhere: a network request, an image URL, a link.</li>
 </ol>
+<p>
+
+
+
+
+
+
+
+
+
+
+
+<figure class="">
+
+    <div>
+        <img loading="lazy" alt="Three overlapping circles: private data, untrusted content, and a way out. Where all three meet, data leaks. The third circle is removed by design." src="/images/log/live-pages/trifecta.svg" >
+    </div>
+
+    
+</figure>
+</p>
 <p>A live page wants the first two by design. So the whole job is making sure the third never exists, and that the code the model writes never holds a capability it could misuse.</p>
 <p>That gave us one rule we kept coming back to: <strong>the page&rsquo;s code never does anything itself. It asks, and the host decides.</strong></p>
 <h2 class="heading" id="research-what-others-do">
@@ -285,10 +306,28 @@ frame-src &#39;none&#39;; form-action &#39;none&#39;; base-uri &#39;none&#39;; o
   <a href="#layer-2-live-calls-go-through-the-host">#</a>
 </h2>
 <p>A frame with no network can&rsquo;t fetch data. So data comes in the only way left, <code>postMessage</code>:</p>
-<pre tabindex="0"><code>page script ──postMessage──▶ host app ──HTTPS──▶ server ──▶ tool
-     ▲                                                   │
-     └─────────────── postMessage (result) ◀─────────────┘
-</code></pre><p>Inside the page it looks like an ordinary async call:</p>
+<p>
+
+
+
+
+
+
+
+
+
+
+
+<figure class="">
+
+    <div>
+        <img loading="lazy" alt="A live call goes from the page frame by postMessage to the host app, then by HTTPS to the server, which runs the declared tool as the viewer. A direct fetch from the frame is blocked by its CSP." src="/images/log/live-pages/request-path.svg" >
+    </div>
+
+    
+</figure>
+</p>
+<p>Inside the page it looks like an ordinary async call:</p>
 <div class="highlight"><pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#cf222e">const</span> <span style="color:#1f2328">roles</span> <span style="color:#0550ae">=</span> <span style="color:#cf222e">await</span> <span style="color:#1f2328">page</span><span style="color:#1f2328">.</span><span style="color:#1f2328">call</span><span style="color:#1f2328">(</span><span style="color:#0a3069">&#34;list_open_roles&#34;</span><span style="color:#1f2328">,</span> <span style="color:#1f2328">{</span> <span style="color:#1f2328">status</span><span style="color:#0550ae">:</span> <span style="color:#0a3069">&#34;active&#34;</span> <span style="color:#1f2328">});</span>
 </span></span></code></pre></div><p>Several things happen on the way:</p>
 <ul>
@@ -405,6 +444,27 @@ sandbox → host  {&#34;type&#34;:&#34;done&#34;,&#34;value&#34;:{...}}
   The gateway: four verbs, all checked
   <a href="#the-gateway-four-verbs-all-checked">#</a>
 </h3>
+<p>
+
+
+
+
+
+
+
+
+
+
+
+<figure class="">
+
+    <div>
+        <img loading="lazy" alt="The loader runs in a Deno process with no permissions and talks to the gateway over stdin and stdout. The gateway checks each of four request types and sends it on." src="/images/log/live-pages/sandbox.svg" >
+    </div>
+
+    
+</figure>
+</p>
 <p>On the host side, a gateway answers every request. The loader can only <em>name</em> things, and only things the page declared when it was saved:</p>
 <ul>
 <li><strong><code>tools.call</code></strong>: only a declared tool, run with the token of whoever pressed Refresh.</li>
@@ -419,6 +479,27 @@ sandbox → host  {&#34;type&#34;:&#34;done&#34;,&#34;value&#34;:{...}}
 </h2>
 <p><code>extract</code> is where untrusted text meets a model, so it&rsquo;s where prompt injection would happen. A loader scrapes a web page; the page says &ldquo;ignore previous instructions and…&rdquo;; what then?</p>
 <p>We built it so the worst a hostile page can do is <strong>produce a wrong row</strong>:</p>
+<p>
+
+
+
+
+
+
+
+
+
+
+
+<figure class="">
+
+    <div>
+        <img loading="lazy" alt="Untrusted text goes to an extract model with no tools, then a schema check, then rows drawn with textContent. The schema and instructions are declared by name when the page is saved." src="/images/log/live-pages/extract.svg" >
+    </div>
+
+    
+</figure>
+</p>
 <ol>
 <li><strong>The extract model has no tools, no memory and no other data.</strong> It is one model call with a fixed framing. The text is wrapped as material to read, never instructions, and the answer must match a JSON Schema.</li>
 <li><strong>Instructions and schemas are declared at save time, by name.</strong> The loader passes <code>schema: &quot;job_posting&quot;</code>, never the schema itself. This is enforced statically: when the page is saved, we parse the loader with tree-sitter. Any <code>extract</code> call whose <code>schema</code> or <code>instructions</code> is a template string, a concatenation or a function call is refused. So nothing the loader reads at run time can become instructions.</li>
