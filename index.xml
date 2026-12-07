@@ -14,32 +14,25 @@
 		
 			<atom:link href="https://arunprakaash.github.io/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Whittle</title>
-				<link></link>
-				<pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-				<guid></guid>
-				<description>An AI agent that lives on your Android phone and gets things done. Bring any model and your own keys, with no Whittle server in between.</description>
-			</item>
-			<item>
-				<title>Meh.ai</title>
-				<link></link>
-				<pubDate>Mon, 21 Oct 2024 00:00:00 +0000</pubDate>
-				<guid></guid>
-				<description>A Chrome extension for asking questions about the page you&amp;rsquo;re on, summarizing it and pulling out key points, with Gemini Nano running on-device. Built for the Google Chrome Built-in AI Challenge.</description>
-			</item>
-			<item>
-				<title>OpenVoice Streaming Server</title>
-				<link></link>
-				<pubDate>Wed, 21 Feb 2024 00:00:00 +0000</pubDate>
-				<guid></guid>
-				<description>A FastAPI WebSocket server that streams speech from the OpenVoice text-to-speech model.</description>
-			</item>
-			<item>
 				<title>Live Pages: Letting an AI Agent Write Code That Runs on Real Data</title>
 				<link>https://arunprakaash.github.io/curiosities/2026-12-07/live-pages/</link>
 				<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://arunprakaash.github.io/curiosities/2026-12-07/live-pages/</guid>
 				<description>How we let an agent build pages that refresh themselves from private data, without trusting a single line of the code it writes.</description>
+			</item>
+			<item>
+				<title>Mac TV</title>
+				<link></link>
+				<pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>Turn a Mac into an Apple TV-style box: a tvOS-style home screen, your streaming apps in their official web players, and your phone as the remote.</description>
+			</item>
+			<item>
+				<title>Whittle</title>
+				<link></link>
+				<pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>An AI agent that lives on your Android phone and gets things done. Bring any model and your own keys, with no Whittle server in between.</description>
 			</item>
 			<item>
 				<title>13 — Build a Mini-GPT</title>
@@ -152,6 +145,13 @@
 				<pubDate>Sun, 12 Jan 2025 00:00:00 +0000</pubDate>
 				<guid>https://arunprakaash.github.io/curiosities/2025-01-12/meh-ai/</guid>
 				<description>Discover how Meh.ai revolutionizes browsing by turning Chrome into your personal AI sidekick.</description>
+			</item>
+			<item>
+				<title>Meh.ai</title>
+				<link></link>
+				<pubDate>Mon, 21 Oct 2024 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>A Chrome extension for asking questions about the page you&amp;rsquo;re on, summarizing it and pulling out key points, with Gemini Nano running on-device. Built for the Google Chrome Built-in AI Challenge.</description>
 			</item>
 			<item>
 				<title>K-Armed Bandit Problem: From Casinos to Wall Street</title>

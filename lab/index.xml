@@ -10,8 +10,29 @@
 		
 		
 		
-			<lastBuildDate></lastBuildDate>
+			<lastBuildDate>Sat, 31 Oct 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://arunprakaash.github.io/lab/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mac TV</title>
+				<link></link>
+				<pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>Turn a Mac into an Apple TV-style box: a tvOS-style home screen, your streaming apps in their official web players, and your phone as the remote.</description>
+			</item>
+			<item>
+				<title>Whittle</title>
+				<link></link>
+				<pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>An AI agent that lives on your Android phone and gets things done. Bring any model and your own keys, with no Whittle server in between.</description>
+			</item>
+			<item>
+				<title>Meh.ai</title>
+				<link></link>
+				<pubDate>Mon, 21 Oct 2024 00:00:00 +0000</pubDate>
+				<guid></guid>
+				<description>A Chrome extension for asking questions about the page you&amp;rsquo;re on, summarizing it and pulling out key points, with Gemini Nano running on-device. Built for the Google Chrome Built-in AI Challenge.</description>
+			</item>
 	</channel>
 </rss>
